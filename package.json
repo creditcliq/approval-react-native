@@ -85,6 +85,7 @@
   "peerDependencies": {
     "react": "*",
     "react-native": "*",
+    "react-native-safe-area-context": ">=4.0.0",
     "react-native-webview": ">=13.16.0"
   },
   "workspaces": [
@@ -157,9 +158,5 @@
       "jest"
     ],
     "version": "0.55.1"
-  },
-  "dependencies": {
-    "react-native-safe-area-context": "^5.6.2",
-    "react-native-webview": "^13.16.0"
   }
 }

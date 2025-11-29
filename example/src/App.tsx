@@ -14,7 +14,7 @@ export default function App() {
       <ApprovalView
         isVisible={isVisible}
         modules={['income', 'credit', 'recova']}
-        incomeForm="test"
+        // incomeForm="test"
         publicKey="pk_test_1234567890" // Use your real Key
         onClose={() => {
           console.log('Closed');

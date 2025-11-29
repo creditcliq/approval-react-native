@@ -27,7 +27,7 @@ export const ApprovalView: React.FC<ApprovalProps> = ({
     const params = new URLSearchParams({
       module: modules.join(','), // backend expects comma-separated module list
       publicKey,
-      incomeForm,
+      ...(incomeForm && { incomeForm }), // Only include if defined
       platform: 'mobile', // Good practice to track source
     });
     return `${BASE_URL}?${params.toString()}`;

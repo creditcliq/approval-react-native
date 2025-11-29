@@ -4158,7 +4158,9 @@ __metadata:
     react-native: "npm:0.81.5"
     react-native-builder-bob: "npm:^0.40.13"
     react-native-monorepo-config: "npm:^0.1.9"
+    react-native-safe-area-context: "npm:^5.6.2"
     react-native-web: "npm:~0.21.0"
+    react-native-webview: "npm:^13.16.0"
   languageName: unknown
   linkType: soft
 

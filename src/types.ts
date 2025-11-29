@@ -4,7 +4,7 @@ export interface ApprovalProps {
   /** module */
   modules: ('income' | 'credit' | 'recova' | 'identity')[];
   /** incomeForm */
-  incomeForm: string;
+  incomeForm?: string;
   /** Callback when verification is successful */
   onSuccess: (data: any) => void;
   /** Callback when user closes the modal or verification fails/cancels */
